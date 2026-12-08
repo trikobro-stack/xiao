@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Фигурки, манга и косплей — найди свой фандом в KITSUNE CLUB.">
+    <title>KITSUNE CLUB — магазин аниме-товаров</title>
+    <link rel="stylesheet" href="cam.css">
+</head>
+<body>
+    <div class="shipping-bar">
+        <span>✦ Бесплатная доставка по Казахстану от 10.000 тенге</span>
+        <a href="#catalog">Найди свой фандом у нас <span aria-hidden="true">→</span></a>
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Kitsune Club — главная">
+            <span class="brand-mark" aria-hidden="true">狐</span>
+            <span class="brand-name">KITSUNE<small>CLUB</small></span>
+        </a>
+        <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <input id="searchInput" type="search" placeholder="Поиск по товарам" aria-label="Поиск по товарам">
+            <kbd>⌕</kbd>
+        </label>
+        <div class="header-actions">
+            <a class="header-link" href="#about"><span aria-hidden="true">♙</span><span>Войти</span></a>
+            <button class="header-link favorite-link" id="favoritesButton" type="button" aria-label="Избранное"><span aria-hidden="true">♡</span><span>Избранное</span></button>
+            <button class="header-link cart-link" id="cartButton" type="button" aria-label="Корзина, товаров: 0">
+                <span class="cart-icon" aria-hidden="true">🛒</span><span>Корзина</span><b id="cartCount">0</b>
+            </button>
+        </div>
+    </header>
+
+    <nav class="catalog-nav" aria-label="Каталог товаров">
+        <a class="catalog-toggle" href="#categories"><span aria-hidden="true">☰</span> Каталог товаров</a>
+        <a href="#catalog" data-category-link="figures">Фигурки</a>
+        <a href="#catalog" data-category-link="manga">Манга</a>
+        <a href="#catalog" data-category-link="cosplay">Косплей</a>
+        <a href="#new">Новинки</a>
+        <a href="#about">О магазине</a>
+    </nav>
+
+    <main>
+        <section class="banner-wrap" aria-label="Специальные предложения">
+            <div class="banner-slider" id="bannerSlider">
+                <article class="banner-slide banner-one active" aria-hidden="false">
+                    <div class="banner-copy">
+                        <span class="banner-kicker">KITSUNE CLUB · КОЛЛЕКЦИЯ</span>
+                        <h1>Твоя полка.<br><em>Твоя история.</em></h1>
+                        <p>Фигурки, манга и косплей для тех, кто живёт любимыми историями.</p>
+                        <a class="banner-button" href="#catalog">Смотреть каталог <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="image-slot banner-image-slot"><img src="фигурка дань хэня.webp" alt="Коллекционная фигурка Дан Хэн"></div>
+                </article>
+                <article class="banner-slide banner-two" aria-hidden="true">
+                    <div class="banner-copy">
+                        <span class="banner-kicker">НОВАЯ ГЛАВА</span>
+                        <h2>Истории,<br><em>которые рядом.</em></h2>
+                        <p>Открой мангу, к которой захочется возвращаться.</p>
+                        <a class="banner-button" href="#catalog" data-category-link="manga">Выбрать мангу <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="image-slot banner-image-slot"><img src="манга девочки волшебницы.jpg" alt="Манга Девочки-волшебницы"></div>
+                </article>
+                <article class="banner-slide banner-three" aria-hidden="true">
+                    <div class="banner-copy">
+                        <span class="banner-kicker">СОЗДАЙ СВОЙ ОБРАЗ</span>
+                        <h2>Сегодня ты —<br><em>главный герой.</em></h2>
+                        <p>Аксессуары и детали для твоего следующего косплея.</p>
+                        <a class="banner-button" href="#catalog" data-category-link="cosplay">Войти в образ <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="image-slot banner-image-slot"><img src="косплей ху тао.jpg" alt="Косплей Ху Тао"></div>
+                </article>
+                <button class="slider-arrow slider-prev" type="button" aria-label="Предыдущий баннер">‹</button>
+                <button class="slider-arrow slider-next" type="button" aria-label="Следующий баннер">›</button>
+                <div class="slider-dots" role="group" aria-label="Выбрать баннер">
+                    <button class="slider-dot active" type="button" aria-label="Баннер 1" aria-pressed="true"></button>
+                    <button class="slider-dot" type="button" aria-label="Баннер 2" aria-pressed="false"></button>
+                    <button class="slider-dot" type="button" aria-label="Баннер 3" aria-pressed="false"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories content-wrap" id="categories" aria-labelledby="categoryTitle">
+            <div class="section-title">
+                <div><p class="eyebrow">Выбирай свой раздел</p><h2 id="categoryTitle">Каталог товаров</h2></div>
+                <a class="all-link" href="#catalog">Весь каталог <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="category-grid">
+                <a class="category-card category-figures" href="#catalog" data-category-link="figures">
+                    <div class="image-slot category-image"><img src="фигурка дань хэня.webp" alt="Коллекционные фигурки"></div>
+                    <span class="category-label">01 / Коллекция</span><strong>Фигурки</strong><span class="category-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="category-card category-manga" href="#catalog" data-category-link="manga">
+                    <div class="image-slot category-image"><img src="манга девочки волшебницы.jpg" alt="Манга"></div>
+                    <span class="category-label">02 / Истории</span><strong>Манга</strong><span class="category-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="category-card category-cosplay" href="#catalog" data-category-link="cosplay">
+                    <div class="image-slot category-image"><img src="косплей ху тао.jpg" alt="Костюм для косплея"></div>
+                    <span class="category-label">03 / Перевоплощение</span><strong>Косплей</strong><span class="category-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="category-card category-merch" href="#catalog" data-category-link="all">
+                    <div class="image-slot category-image"><img src="эксесуары.jpg" alt="Аксессуары для косплея"></div>
+                    <span class="category-label">04 / Милые детали</span><strong>Аксессуары</strong><span class="category-arrow" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="products content-wrap" id="catalog" aria-labelledby="productsTitle">
+            <div class="section-title product-title" id="new">
+                <div><p class="eyebrow">Свежие поступления</p><h2 id="productsTitle">Новинки магазина</h2></div>
+                <a class="all-link" href="#catalog">Смотреть все <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="product-toolbar">
+                <div class="filter-list" role="group" aria-label="Фильтр товаров">
+                    <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Все товары</button>
+                    <button class="filter-button" type="button" data-filter="figures" aria-pressed="false">Фигурки</button>
+                    <button class="filter-button" type="button" data-filter="manga" aria-pressed="false">Манга</button>
+                    <button class="filter-button" type="button" data-filter="cosplay" aria-pressed="false">Косплей</button>
+                </div>
+                <span class="results-count" id="resultsCount">16 товаров</span>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <article class="product-card" data-category="figures" data-name="фигурка с лазурным драконом">
+                    <div class="product-image image-slot"><img src="фигурка дань хэня.webp" alt="Фигурка с лазурным драконом"><span class="product-badge">ХИТ</span><button class="favorite-button" type="button" aria-label="Добавить фигурку в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Фигурки · коллекция</p><h3>Фигурка с Дань Хэнем из игры Honkai Star Rail</h3>
+                    <div class="product-buy"><strong>20.000 ₸</strong><button class="add-button" type="button" data-product="Фигурка с лазурным драконом">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="manga" data-name="девочка волшебница мадока том 3">
+                    <div class="product-image image-slot"><img src="манга девочки волшебницы.jpg" alt="Манга «Девочка-волшебница Мадока», том 3"><span class="product-badge badge-new">НОВИНКА</span><button class="favorite-button" type="button" aria-label="Добавить мангу в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Манга · том 3</p><h3>Девочка-волшебница Мадока</h3>
+                    <div class="product-buy"><strong>7.000 ₸</strong><button class="add-button" type="button" data-product="Девочка-волшебница Мадока">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="cosplay" data-name="косплейный костюм с узорами">
+                    <div class="product-image image-slot"><img src="косплей ху тао.jpg" alt="Косплейный костюм Ху Тао"><span class="product-badge badge-limited">ЛИМИТИРОВАНО</span><button class="favorite-button" type="button" aria-label="Добавить костюм в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Косплей · костюм</p><h3>Косплей на Ху Тао из genshin impact</h3>
+                    <div class="product-buy"><strong>50.000 ₸</strong><button class="add-button" type="button" data-product="Косплей на Ху Тао из genshin impact">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="figures" data-name="коллекционная фигурка">
+                    <div class="product-image image-slot"><img src="фигурка женщины.jpg" alt="Коллекционная фигурка девушки с голубыми волосами"><span class="product-badge badge-new">НОВИНКА</span><button class="favorite-button" type="button" aria-label="Добавить фигурку в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Фигурки · коллекция</p><h3>Коллекционная фигурка Мику</h3>
+                    <div class="product-buy"><strong>10.000 ₸</strong><button class="add-button" type="button" data-product="Коллекционная фигурка">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="manga" data-name="манга том 3">
+                    <div class="product-image image-slot"><img src="манга токийские мстители.jpg" alt="Манга «Токийские мстители», том 3"><span class="product-badge">БЕСТСЕЛЛЕР</span><button class="favorite-button" type="button" aria-label="Добавить мангу в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Манга · том 3</p><h3>Токийские мстители</h3>
+                    <div class="product-buy"><strong>11.150 ₸</strong><button class="add-button" type="button" data-product="Токийские мстители, том 3">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="manga" data-name="очень приятно бог манга">
+                    <div class="product-image image-slot"><img src="Очень приятно бог.jpg" alt="Манга «Очень приятно, Бог»"><span class="product-badge badge-new">НОВИНКА</span><button class="favorite-button" type="button" aria-label="Добавить мангу «Очень приятно, Бог» в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Манга · романтика</p><h3>Очень приятно, Бог</h3>
+                    <div class="product-buy"><strong>8.500 ₸</strong><button class="add-button" type="button" data-product="Очень приятно, Бог">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="manga" data-name="клинок рассекающий демонов манга">
+                    <div class="product-image image-slot"><img src="Клинок расикающих демонов.webp" alt="Манга «Клинок, рассекающий демонов»"><span class="product-badge">ХИТ</span><button class="favorite-button" type="button" aria-label="Добавить мангу «Клинок, рассекающий демонов» в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Манга · полный набор</p><h3>Клинок, рассекающий демонов</h3>
+                    <div class="product-buy"><strong>65.000 ₸</strong><button class="add-button" type="button" data-product="Клинок, рассекающий демонов">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="cosplay" data-name="косплейный костюм">
+                    <div class="product-image image-slot"><img src="косплей джинкс.jpg" alt="Косплей Джинкс из Arcane"><span class="product-badge badge-limited">МАЛО ОСТАЛОСЬ</span><button class="favorite-button" type="button" aria-label="Добавить костюм в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Косплей · костюм</p><h3>Косплей на Джинкс из Arcane</h3>
+                    <div class="product-buy"><strong>70.000 ₸</strong><button class="add-button" type="button" data-product="Косплей на Джинкс из Arcane">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="cosplay" data-name="косплей сенджу токийские мстители">
+                    <div class="product-image image-slot"><img src="косплей на сенджу.jpg" alt="Косплей на Сенджу из Токийских мстителей"><span class="product-badge badge-new">НОВИНКА</span><button class="favorite-button" type="button" aria-label="Добавить косплей на Сенджу в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Косплей · костюм</p><h3>Косплей на Сенджу</h3>
+                    <div class="product-buy"><strong>55.000 ₸</strong><button class="add-button" type="button" data-product="Косплей на Сенджу">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="cosplay" data-name="косплей муичиро клинок рассекающий демонов">
+                    <div class="product-image image-slot"><img src="косплей на муичиро.jpg" alt="Косплей на Муичиро из Клинка, рассекающего демонов"><span class="product-badge badge-limited">ЛИМИТИРОВАННО</span><button class="favorite-button" type="button" aria-label="Добавить косплей на Муичиро в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Косплей · костюм</p><h3>Косплей на Муичиро</h3>
+                    <div class="product-buy"><strong>58.000 ₸</strong><button class="add-button" type="button" data-product="Косплей на Муичиро">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="cosplay" data-name="косплей аня family spy">
+                    <div class="product-image image-slot"><img src="косплей на Аню.jpg" alt="Косплей на Аню Форджер из Spy × Family"><span class="product-badge badge-new">НОВИНКА</span><button class="favorite-button" type="button" aria-label="Добавить косплей на Аню в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Косплей · костюм</p><h3>Косплей на Аню</h3>
+                    <div class="product-buy"><strong>45.000 ₸</strong><button class="add-button" type="button" data-product="Косплей на Аню">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="cosplay" data-name="косплей мику хацунэ">
+                    <div class="product-image image-slot"><img src="косплей на мику.jpg" alt="Косплей на Хацунэ Мику"><span class="product-badge">ХИТ</span><button class="favorite-button" type="button" aria-label="Добавить косплей на Мику в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Косплей · костюм</p><h3>Косплей на Мику</h3>
+                    <div class="product-buy"><strong>60.000 ₸</strong><button class="add-button" type="button" data-product="Косплей на Мику">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="figures" data-name="фигурка волшебника">
+                    <div class="product-image image-slot"><img src="фигурка волшебника.jpg" alt="Фигурка волшебника"><span class="product-badge badge-new">НОВИНКА</span><button class="favorite-button" type="button" aria-label="Добавить фигурку волшебника в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Фигурки · коллекция</p><h3>Фигурка волшебника</h3>
+                    <div class="product-buy"><strong>40.500 ₸</strong><button class="add-button" type="button" data-product="Фигурка волшебника">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="figures" data-name="фигурка годжо сатору магическая битва">
+                    <div class="product-image image-slot"><img src="фигурка годжо саторо из магической битвы.jpg" alt="Фигурка Годжо Сатору из Магической битвы"><span class="product-badge">ХИТ</span><button class="favorite-button" type="button" aria-label="Добавить фигурку Годжо Сатору в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Фигурки · коллекция</p><h3>Фигурка Годжо Сатору</h3>
+                    <div class="product-buy"><strong>11.000 ₸</strong><button class="add-button" type="button" data-product="Фигурка Годжо Сатору">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="figures" data-name="фигурка итачи наруто">
+                    <div class="product-image image-slot"><img src="фигурка итачи из аниме наруто.jpg" alt="Фигурка Итачи из аниме Наруто"><span class="product-badge badge-limited">ЛИМИТИРОВАННО</span><button class="favorite-button" type="button" aria-label="Добавить фигурку Итачи в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Фигурки · коллекция</p><h3>Фигурка Итачи из Наруто</h3>
+                    <div class="product-buy"><strong>30.500 ₸</strong><button class="add-button" type="button" data-product="Фигурка Итачи из Наруто">В корзину <span>+</span></button></div>
+                </article>
+                <article class="product-card" data-category="figures" data-name="фигурка леви атака титанов">
+                    <div class="product-image image-slot"><img src="фигурка леви из атаки дитанов.jpg" alt="Фигурка Леви из Атаки титанов"><span class="product-badge badge-new">НОВИНКА</span><button class="favorite-button" type="button" aria-label="Добавить фигурку Леви в избранное" aria-pressed="false">♡</button></div>
+                    <p class="product-category">Фигурки · коллекция</p><h3>Фигурка Леви из Атаки титанов</h3>
+                    <div class="product-buy"><strong>50.000 ₸</strong><button class="add-button" type="button" data-product="Фигурка Леви из Атаки титанов">В корзину <span>+</span></button></div>
+                </article>
+            </div>
+            <p class="empty-state" id="emptyState" hidden>Ничего не найдено. Попробуй изменить запрос.</p>
+        </section>
+
+        <section class="promo-banner content-wrap" aria-label="Баннер магазина">
+            <div class="image-slot promo-image"><img src="эксесуары.jpg" alt="Аксессуары магазина KITSUNE CLUB"></div>
+            <div class="promo-copy"><p class="eyebrow">Собирай своё</p><h2>Любимый фандом<br>ближе, чем кажется</h2><a href="#catalog" class="banner-button">Перейти в каталог <span aria-hidden="true">→</span></a></div>
+        </section>
+
+        <section class="benefits content-wrap" id="about" aria-label="Преимущества магазина">
+            <div><span aria-hidden="true">✓</span><p><strong>Проверенные товары</strong><br>Выбираем с заботой о коллекции</p></div>
+            <div><span aria-hidden="true">♡</span><p><strong>Аккуратная упаковка</strong><br>Каждый заказ бережно упакован</p></div>
+            <div><span aria-hidden="true">➤</span><p><strong>Доставка по Казахстану</strong><br>Отправляем в разные города</p></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="#"><span class="brand-mark" aria-hidden="true">狐</span><span class="brand-name">KITSUNE<small>CLUB</small></span></a>
+        <span>Собирай свою вселенную · © 2026</span>
+        <a href="mailto:hello@kitsune.club">Написать нам →</a>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+        const filterButtons = document.querySelectorAll(".filter-button");
+        const categoryLinks = document.querySelectorAll("[data-category-link]");
+        const products = [...document.querySelectorAll(".product-card")];
+        const searchInput = document.getElementById("searchInput");
+        const resultsCount = document.getElementById("resultsCount");
+        const emptyState = document.getElementById("emptyState");
+        const cartCount = document.getElementById("cartCount");
+        const cartButton = document.getElementById("cartButton");
+        const toast = document.getElementById("toast");
+        const slides = [...document.querySelectorAll(".banner-slide")];
+        const slideDots = [...document.querySelectorAll(".slider-dot")];
+        let activeFilter = "all";
+        let cartItems = 0;
+        let currentSlide = 0;
+        let toastTimer;
+
+        function updateProducts() {
+            const query = searchInput.value.trim().toLocaleLowerCase("ru");
+            let visibleCount = 0;
+            products.forEach((product) => {
+                const matchesCategory = activeFilter === "all" || product.dataset.category === activeFilter;
+                const matchesQuery = product.dataset.name.includes(query);
+                product.hidden = !(matchesCategory && matchesQuery);
+                if (!product.hidden) visibleCount += 1;
+            });
+            const pluralForm = new Intl.PluralRules("ru").select(visibleCount);
+            const labels = { one: "товар", few: "товара", many: "товаров", other: "товаров" };
+            resultsCount.textContent = `${visibleCount} ${labels[pluralForm]}`;
+            emptyState.hidden = visibleCount > 0;
+        }
+
+        function setFilter(filter) {
+            activeFilter = filter;
+            filterButtons.forEach((button) => {
+                const active = button.dataset.filter === filter;
+                button.classList.toggle("active", active);
+                button.setAttribute("aria-pressed", String(active));
+            });
+            updateProducts();
+        }
+
+        function showSlide(index) {
+            currentSlide = (index + slides.length) % slides.length;
+            slides.forEach((slide, slideIndex) => {
+                const active = slideIndex === currentSlide;
+                slide.classList.toggle("active", active);
+                slide.setAttribute("aria-hidden", String(!active));
+                slideDots[slideIndex].classList.toggle("active", active);
+                slideDots[slideIndex].setAttribute("aria-pressed", String(active));
+            });
+        }
+
+        function showToast(message) {
+            toast.textContent = message;
+            toast.classList.add("visible");
+            window.clearTimeout(toastTimer);
+            toastTimer = window.setTimeout(() => toast.classList.remove("visible"), 2400);
+        }
+
+        filterButtons.forEach((button) => button.addEventListener("click", () => setFilter(button.dataset.filter)));
+        categoryLinks.forEach((link) => link.addEventListener("click", () => setFilter(link.dataset.categoryLink)));
+        searchInput.addEventListener("input", updateProducts);
+
+        document.querySelector(".slider-prev").addEventListener("click", () => showSlide(currentSlide - 1));
+        document.querySelector(".slider-next").addEventListener("click", () => showSlide(currentSlide + 1));
+        slideDots.forEach((dot, index) => dot.addEventListener("click", () => showSlide(index)));
+
+        document.querySelectorAll(".add-button").forEach((button) => {
+            button.addEventListener("click", () => {
+                cartItems += 1;
+                cartCount.textContent = cartItems;
+                cartButton.setAttribute("aria-label", `Корзина, товаров: ${cartItems}`);
+                showToast(`«${button.dataset.product}» добавлен в корзину`);
+            });
+        });
+        cartButton.addEventListener("click", () => showToast(cartItems ? `В корзине товаров: ${cartItems}` : "Корзина пока пуста"));
+
+        document.querySelectorAll(".favorite-button").forEach((button) => {
+            button.addEventListener("click", () => {
+                const favorite = button.classList.toggle("is-favorite");
+                button.textContent = favorite ? "♥" : "♡";
+                button.setAttribute("aria-pressed", String(favorite));
+            });
+        });
+        document.getElementById("favoritesButton").addEventListener("click", () => {
+            const favoriteCount = document.querySelectorAll(".favorite-button.is-favorite").length;
+            showToast(favoriteCount ? `В избранном товаров: ${favoriteCount}` : "Избранное пока пустое");
+        });
+    </script>
+</body>
+</html>
