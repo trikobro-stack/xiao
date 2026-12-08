@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Кинотеатр «Алмаз» - Покупка билетов</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 480px;
+      margin: 40px auto;
+      line-height: 1.5;
+    }
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 16px;
+      background: #2563eb;
+      color: white;
+      border: none;
+    }
+    #receipt {
+      margin-top: 16px;
+      padding: 12px;
+      border-radius: 6px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Покупка билетов в кино</h1>
+
+  <form id="ticket-form">
+    <label for="viewer-name">Имя зрителя:</label>
+    <input id="viewer-name" type="text" placeholder="Например, Алия" />
+
+    <label for="ticket-type">Тип билета:</label>
+    <select id="ticket-type">
+      <option value="standard">Стандарт (1500 тг)</option>
+      <option value="vip">VIP-зал (3000 тг)</option>
+    </select>
+
+    <label for="tickets-count">Количество билетов:</label>
+    <input id="tickets-count" type="number" value="1" />
+
+    <button id="buy-btn" type="button">Купить билет</button>
+  </form>
+
+  <div id="receipt"></div>
+
+  <script>
+    document.getElementById("buy-btn").addEventListener("click", () => {
+      const name = document.getElementById("viewer-name").value.trim();
+      const type = document.getElementById("ticket-type").value;
+      const count = Number(document.getElementById("tickets-count").value);
+      const receipt = document.getElementById("receipt");
+
+      if (!name || !Number.isInteger(count) || count <= 0) {
+        receipt.style.display = "block";
+        receipt.style.background = "#fee2e2";
+        receipt.style.color = "#991b1b";
+        receipt.textContent =
+          "Введите имя зрителя и укажите положительное целое количество билетов.";
+        return;
+      }
+
+      const pricePerTicket = type === "vip" ? 3000 : 1500;
+      const total = pricePerTicket * count;
+
+      receipt.style.display = "block";
+      receipt.style.background = "#4dfce7";
+      receipt.style.color = "#f16534";
+      receipt.textContent = `Билеты оформлены на: ${name}. К оплате: ${total} тг.`;
+    });
+  </script>
+</body>
+</html>
