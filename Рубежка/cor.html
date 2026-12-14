@@ -1,0 +1,202 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cor.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-main">
+            <img src="Снимок.PNG" alt="Logo" class="logo">
+            <nav class="main-nav" aria-label="Основная навигация">
+                <a href="#">Shop <span class="chevron">⌄</span></a>
+                <a href="#">On Sale</a>
+                <a href="#new-arrivals">New Arrivals</a>
+                <a href="#">Brands</a>
+            </nav>
+
+            <div class="search">
+               <button type="button" aria-label="Search">
+                    <span class="search-icon">🔍</span>
+                </button>
+                <div class="search-input">
+                    <input type="search" placeholder="Search for products...">
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <button type="button" aria-label="Корзина">
+                    <span class="cart-icon">🛒</span>
+                </button>
+                <button type="button" aria-label="Профиль">
+                    <span class="profile-icon">👤</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="site-shop">
+        <div class="shop-hero">
+            <div class="shop-info">
+                <img src="Texs.PNG" alt="Find clothes that match your style" class="shop-text">
+                <p class="mini">
+                    Browse through our diverse range of meticulously crafted garments, designed
+                    to bring out your individuality and cater to your sense of style.
+                </p>
+                <a class="shop-button" href="#shop-stats">Shop Now</a>
+                <div class="shop-stats" id="shop-stats">
+                    <div class="shop-stat">
+                        <span>200+</span>
+                        <span>International Brands</span>
+                    </div>
+                    <div class="shop-stat">
+                        <span>2,000+</span>
+                        <span>High-Quality Products</span>
+                    </div>
+                    <div class="shop-stat">
+                        <span>30,000+</span>
+                        <span>Happy Customers</span>
+                    </div>
+                </div>
+            </div>
+            <div class="shop-image">
+                <img src="b26fea69ccfd8aa5825862cdb9604a4fb4930464.jpg" alt="Models wearing casual clothes">
+                <span class="spark spark-top" aria-hidden="true"></span>
+                <span class="spark spark-left" aria-hidden="true"></span>
+            </div>
+        </div>
+        <div class="brand-strip" aria-label="Бренды одежды">
+            <img src="Снимок экрана 2026-12-15 000345.png" alt="Versace">
+            <img src="ZARA.png">
+            <img src="GUCCI.png">
+            <img src="PRADA.png">
+            <img src="CALVIN.png">
+        </div>
+        <section class="new-arrivals" id="new-arrivals" aria-labelledby="new-arrivals-title">
+            <h2 class="new-arrivals__title" id="new-arrivals-title">NEW ARRIVALS</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-card__image">
+                        <img src="d40da9a3a7234235e66d6695d9d7098fc3289872.png" alt="Черная футболка с принтом">
+                    </div>
+                    <h3 class="product-card__name">T-shirt with Tape Details</h3>
+                    <div class="product-card__rating">
+                        <span class="rating-stars" aria-hidden="true">★★★★<span class="rating-star-half">★</span></span>
+                    </div>
+                    <div class="product-card__price">$120</div>
+                </article>
+                <article class="product-card">
+                    <div class="product-card__image">
+                        <img src="769b9d60ff941dde9bc0e54431b8d8fe3182f5e9.png" alt="Синие джинсы">
+                    </div>
+                    <h3 class="product-card__name">Skinny Fit Jeans</h3>
+                    <div class="product-card__rating">
+                        <span class="rating-stars" aria-hidden="true">★★★<span class="rating-star-half">★</span></span>
+                    </div>
+                    <div class="product-card__price">
+                        <span>$240</span>
+                        <span class="product-card__discount">-20%</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-card__image">
+                        <img src="bbf411c25fc84f87eeac1062fbe47f49c192d4f2.png" alt="Красно-синяя клетчатая рубашка">
+                    </div>
+                    <h3 class="product-card__name">Checkered Shirt</h3>
+                    <div class="product-card__rating">
+                        <span class="rating-stars" aria-hidden="true">★★★★★</span>
+                    </div>
+                    <div class="product-card__price">$180</div>
+                </article>
+                <article class="product-card">
+                    <div class="product-card__image">
+                        <img src="345742c27cc557f42cf1d489f7cc811856b90e9f.png" alt="Оранжевая футболка в полоску">
+                    </div>
+                    <h3 class="product-card__name">Sleeve Striped T-shirt</h3>
+                    <div class="product-card__rating">
+                        <span class="rating-stars" aria-hidden="true">★★★★<span class="rating-star-half">★</span></span>
+                    </div>
+                    <div class="product-card__price">
+                        <span>$130</span>
+                        <span class="product-card__discount">-30%</span>
+                    </div>
+                </article>
+            </div>
+            <button class="view-all-button" type="button">View All</button>
+        </section>
+        <section class="top-selling" aria-labelledby="top-selling-title">
+            <h2 class="new-arrivals__title" id="top-selling-title">TOP SELLING</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-card__image">
+                        <img src="e01f5d3cd9029bd465a4c7158689ab1619693014.png" alt="Зеленая рубашка в полоску">
+                    </div>
+                    <h3 class="product-card__name">Vertical Striped Shirt</h3>
+                    <div class="product-card__rating">
+                        <span class="rating-stars" aria-hidden="true">★★★★★</span>
+                    </div>
+                    <div class="product-card__price">
+                        <span>$212</span>
+                        <span class="product-card__discount">-20%</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-card__image">
+                        <img src="57234b01d5fcac5632cf6823570ca2d1d53d7d73.png" alt="Оранжевая футболка с графическим принтом">
+                    </div>
+                    <h3 class="product-card__name">Courage Graphic T-shirt</h3>
+                    <div class="product-card__rating">
+                        <span class="rating-stars" aria-hidden="true">★★★★</span>
+                    </div>
+                    <div class="product-card__price">$145</div>
+                </article>
+                <article class="product-card">
+                    <div class="product-card__image">
+                        <img src="89515d714a66d9ca1401101dee4cc689f8bb5ad2.png" alt="Синие джинсовые шорты">
+                    </div>
+                    <h3 class="product-card__name">Loose Fit Bermuda Shorts</h3>
+                    <div class="product-card__rating">
+                        <span class="rating-stars" aria-hidden="true">★★★</span>
+                    </div>
+                    <div class="product-card__price">$80</div>
+                </article>
+                <article class="product-card">
+                    <div class="product-card__image">
+                        <img src="f180c76808e2ff8a46be56aa933f031aed3abe75.png" alt="Черные узкие джинсы">
+                    </div>
+                    <h3 class="product-card__name">Faded Skinny Jeans</h3>
+                    <div class="product-card__rating">
+                        <span class="rating-stars" aria-hidden="true">★★★★<span class="rating-star-half">★</span>
+                    </span>
+                    </div>
+                    <div class="product-card__price">$210</div>
+                </article>
+            </div>
+            <button class="view-all-button" type="button">View All</button>
+        </section>
+        <section class="dress-styles" aria-labelledby="dress-styles-title">
+            <h2 class="dress-styles__title" id="dress-styles-title">BROWSE BY DRESS STYLE</h2>
+            <div class="dress-styles__grid">
+                <article class="dress-style dress-style--casual">
+                    <h3>Casual</h3>
+                    <img src="e1b774aba32d9a769caba77c08e107a9198dcd6d.png">
+                </article>
+                <article class="dress-style dress-style--formal">
+                    <h3>Formal</h3>
+                    <img src="e46ed6ac8bdbe2c750dcc6e834bf1d98a4a73b29.png">
+                </article>
+                <article class="dress-style dress-style--party">
+                    <h3>Party</h3>
+                    <img src="aa19c69e82cd85a823c989c1c8631bd976e2cbfb.png">
+                </article>
+                <article class="dress-style dress-style--gym">
+                    <h3>Gym</h3>
+                    <img src="fce658e0c17a220fe8bfb1126626f3ab58a761ec.png">
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
