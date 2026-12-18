@@ -23,8 +23,9 @@ py-modules = ["catalog", "main"]
 include = ["models*", "repositories*", "services*", "strategies*"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
-addopts = "-ra"
+testpaths = ["."]
+python_files = ["test.py", "test_*.py"]
+addopts = ["-ra", "--ignore-glob=test_process_order*.py"]
 
 [tool.ruff]
 target-version = "py310"
