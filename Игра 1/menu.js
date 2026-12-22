@@ -377,12 +377,12 @@ function renderSettings() {
 function renderAuthors() {
     return `<p class="panel-kicker">КОМАНДА MISTBOUND</p>
         <h2 class="panel-title">Авторы проекта</h2>
-        <p class="panel-copy">Идея, история и оформление — команда проекта Mistbound.</p>
+        <p class="panel-copy">Mistbound вдохновлен масштабными ролевыми мирами Skyrim и ARK. Ниже указаны ключевые создатели этих проектов.</p>
         <div class="save-list">
-            <div class="save-slot"><div><strong>МИР И СЮЖЕТ</strong><span>Концепция приключения в ледяном тумане</span></div></div>
-            <div class="save-slot"><div><strong>ИНТЕРФЕЙС</strong><span>Главное меню и демоверсия игры</span></div></div>
+            <div class="save-slot"><div><strong>The Elder Scrolls V: Skyrim</strong><span>Тодд Ховард — режиссёр и исполнительный продюсер; Брюс Несмит — ведущий дизайнер; Эмил Паглиаруло — ведущий сценарист</span></div></div>
+            <div class="save-slot"><div><strong>ARK: Survival Evolved</strong><span>Джереми Стиглитц и Джесси Рапчак — соавторы концепции и руководители разработки Studio Wildcard</span></div></div>
         </div>
-        <p class="panel-copy">Имена авторов можно заменить на участников команды.</p>`;
+        <p class="panel-copy">Идея, история и оформление Mistbound — команда проекта Mistbound.</p>`;
 }
 
 function renderGuide() {
