@@ -780,7 +780,3 @@ h1, h2, h3 {
     animation: loading-dots 1.2s steps(4, end) infinite;
 }
 
-@keyframes loading-dots {
-    from { width: 0; }
-    to { width: 1.5em; }
-}
